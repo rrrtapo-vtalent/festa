@@ -17,7 +17,7 @@
     },
     {
       "nome": "Benz",
-      "pagato": false
+      "pagato": true
     },
     {
       "nome": "Bos",
