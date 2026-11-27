@@ -33,7 +33,7 @@
     },
     {
       "nome": "Diego",
-      "pagato": false
+      "pagato": true
     },
     {
       "nome": "Nicho",
