@@ -1,0 +1,43 @@
+{
+  "revtag": "rrrtapo",
+  "totale": 27.45,
+  "quota": 3.05,
+  "persone": [
+    {
+      "nome": "Missa",
+      "pagato": false
+    },
+    {
+      "nome": "Appia",
+      "pagato": false
+    },
+    {
+      "nome": "Batman",
+      "pagato": false
+    },
+    {
+      "nome": "Benz",
+      "pagato": false
+    },
+    {
+      "nome": "Bos",
+      "pagato": false
+    },
+    {
+      "nome": "Gio l'onnipotente el plantero mio fratello reel sghigno",
+      "pagato": false
+    },
+    {
+      "nome": "Den",
+      "pagato": false
+    },
+    {
+      "nome": "Diego",
+      "pagato": false
+    },
+    {
+      "nome": "Nicho",
+      "pagato": false
+    }
+  ]
+}
