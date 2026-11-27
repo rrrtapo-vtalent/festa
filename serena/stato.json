@@ -5,7 +5,7 @@
   "persone": [
     {
       "nome": "Missa",
-      "pagato": false
+      "pagato": true
     },
     {
       "nome": "Appia",
@@ -25,7 +25,7 @@
     },
     {
       "nome": "Gio l'onnipotente el plantero mio fratello reel sghigno",
-      "pagato": false
+      "pagato": true
     },
     {
       "nome": "Den",
