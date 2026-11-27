@@ -29,7 +29,7 @@
     },
     {
       "nome": "Den",
-      "pagato": false
+      "pagato": true
     },
     {
       "nome": "Diego",
